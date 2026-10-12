@@ -1,3 +1,5 @@
+![Profile Views](https://komarev.com/ghpvc/?username=malavikarajeev126-sketch&color=orange)
+
 Hi, I'm Malavika Rajeevan
 
  BTech in IT (CUSAT)+ BS in Data Science (IIT Madras)
