@@ -4,12 +4,6 @@ Hi, I'm Malavika Rajeevan
 
  BTech in IT (CUSAT)+ BS in Data Science (IIT Madras)
 
- Building real-world AI solutions
-
- Passionate about Data Science & AI, exploring machine learning, intelligent systems, and real-world problem solving
-
- I’m currently working on machine learning projects and real-world applications
-
  Ask me about AI/ML, problem-solving, and building real-world projects
 
  How to reach me: malavikarajeev126@gmail.com  
