@@ -9,11 +9,5 @@ Hi, I'm Malavika Rajeevan
  How to reach me: malavikarajeev126@gmail.com  
 
                      LinkedIn: https://www.linkedin.com/in/malavika-rajeevan-114ba8386/
-                    
-                     Instagram: https://www.instagram.com/___.malavika.___126/
-
- Pronouns: She/Her
-
- Fun fact: I believe good data > complex models
-
+                  
  Turning data into decisions and ideas into impact
